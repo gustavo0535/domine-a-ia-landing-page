@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }</script>
 <title>Domine a IA: Do Zero à Proficiência para Aplicar no seu Negócio</title>
 <meta name="description" content="O guia completo para sair do zero absoluto e dominar ChatGPT, Claude e Gemini, com um plano prático de 30 dias para aplicar direto no seu negócio.">
 <style>
@@ -707,6 +708,13 @@
     if(heroBottom < 0){ sticky.classList.add('show'); }
     else { sticky.classList.remove('show'); }
   });
+
+  function forceTopIfNoHash(){
+    if(!location.hash){ window.scrollTo(0, 0); }
+  }
+  forceTopIfNoHash();
+  window.addEventListener('load', forceTopIfNoHash);
+  window.addEventListener('pageshow', forceTopIfNoHash);
 </script>
 
 </body>
